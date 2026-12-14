@@ -1,0 +1,318 @@
+* {
+  margin: 0;
+  padding: 0;
+
+  a p {
+    text-indent: 10px;
+  }
+}
+body {
+  background-color: antiquewhite;
+}
+header {
+  padding-top: 20px;
+  background-color: orange;
+  width: 90%;
+  margin: auto;
+  h1 {
+    font-size: 40px;
+    padding-top: 70px;
+    padding-right: 20px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+  }
+  img {
+    width: 125px;
+    height: auto;
+    border-radius: 50%;
+    border: 2px solid black;
+  }
+  p {
+    padding: 20px;
+    text-align: center;
+    width: 70%;
+    margin: auto;
+  }
+}
+.Entete {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+}
+.sous-titre-youtube {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+ion-icon {
+  font-size: 70px;
+  color: rgb(255, 0, 0);
+}
+nav {
+  background-color: rgb(130, 94, 26);
+  border: 3px solid black;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  width: 89%;
+  margin: auto;
+  a {
+    font-weight: bold;
+    text-decoration: none;
+  }
+}
+a:link {
+  color: blue;
+}
+a:visited {
+  color: lightblue;
+}
+a:hover {
+  color: lightblue;
+}
+
+main {
+  width: 85%;
+  margin: auto;
+  background-color: rgb(230, 175, 73);
+  padding-left: 15px;
+  h2 {
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+  }
+}
+main p::first-letter {
+  font-size: 25px;
+}
+main p::selection {
+  background-color: rgb(3, 126, 178);
+  color: aliceblue;
+}
+#cont-grid {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: auto;
+  gap: 0px;
+  grid-template-areas:
+    "tableau tableau"
+    " receptionneur oppose"
+    "passeur passeur"
+    "central libero"
+    "formation formation";
+}
+#Réceptionneur-attaquant {
+  grid-area: receptionneur;
+}
+#opposé-passeur {
+  grid-area: oppose;
+}
+#passeur {
+  grid-area: passeur;
+}
+#central {
+  grid-area: central;
+}
+#libero {
+  grid-area: libero;
+}
+
+#placement {
+  grid-area: tableau;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  p {
+    width: 80%;
+    margin: auto;
+    padding: 30px;
+  }
+}
+table {
+  background-image: url(img/Volleyball_Half_Court.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 60%;
+  margin: auto;
+  padding: 105px;
+  box-shadow: 3px 3px 2px black;
+  height: 350px;
+  td {
+    font-size: 20px;
+    text-align: center;
+    text-shadow: 1px 1px 3px black;
+  }
+}
+
+td:hover {
+  color: red;
+  background-color: white;
+}
+thead,
+tfoot {
+  td {
+    font-style: italic;
+    color: rgb(255, 237, 237);
+  }
+}
+
+caption {
+  font-size: 30px;
+  color: rgb(3, 3, 62);
+}
+
+.position {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin: 75px;
+  img {
+    padding: 25px;
+    width: 400px;
+    height: auto;
+  }
+  figure {
+    background-color: rgb(172, 113, 4);
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid black;
+  }
+  p {
+    padding: 10px;
+  }
+  h3 {
+    text-align: center;
+    color: rgb(40, 30, 5);
+    text-shadow: 2px 2px 4px grey;
+  }
+  img:hover {
+    width: 500px;
+    height: auto;
+  }
+}
+.position figure {
+  background-color: rgb(172, 113, 4);
+  margin: 20px;
+  padding: 15px;
+  border: 1px solid black;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.position figure:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+#Formation {
+  grid-area: formation;
+  width: 100%;
+  margin: auto;
+}
+#intro-formation {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  p {
+    width: 60%;
+  }
+}
+
+form {
+  padding: 20px;
+  width: 30%;
+  margin: auto;
+  text-align: center;
+  background-color: rgb(148, 98, 4);
+  margin-bottom: 60px;
+  margin-top: 60px;
+  box-shadow: 4px 4px 3px black;
+}
+.champ,
+input {
+  padding: 10px;
+}
+
+label {
+  padding: 10px;
+  font-weight: bold;
+}
+button {
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+select {
+  padding: 5px;
+  font-style: italic;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: rgb(247, 173, 89);
+  color: rgb(11, 11, 11);
+}
+
+footer {
+  border: 2px dashed black;
+  padding: 40px;
+  width: 90%;
+  margin: auto;
+  background-color: orange;
+
+  p {
+    font-size: 20px;
+  }
+}
+#reference {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.galerie {
+  margin: 20px;
+  display: grid;
+  gap: 16px;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.galerie img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.galerie img:hover {
+  transform: scale(1.04);
+}
